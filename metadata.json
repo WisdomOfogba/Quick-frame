@@ -1,0 +1,6 @@
+{
+  "name": "Quick-frame Dashboard Playground",
+  "description": "An interactive workspace, documentation, code generator, and real-time simulator for Quick-frame — the high-performance, file-system routed React framework optimized for enterprise-scale web dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
